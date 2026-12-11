@@ -12,7 +12,9 @@ assets/fonts/          Inter, Space Grotesk, JetBrains Mono (auto-hébergées)
 assets/img/            photo de profil
 docs/                  TP, procédures, rapports de stage, CV
 *.html (anciens)       redirections vers les sections de index.html
+404.html               page d'erreur personnalisée
+.well-known/           security.txt (signalement de vulnérabilités)
 AUDIT-SECURITE.md      audit de sécurité et corrections apportées
 ```
 
-Pour publier le site, poussez ces fichiers sur la branche `main`, puis activez GitHub Pages (Settings → Pages → Deploy from branch → `main` / root) et cochez **Enforce HTTPS**.
+Site en ligne : https://raphalfrr.github.io/Portfolio-RFE/ (GitHub Pages, branche `main`).

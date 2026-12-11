@@ -69,8 +69,35 @@ Les 14 documents sont présents deux fois (racine et `docs/`). Leurs noms contie
 | F5 | Menu déroulant « Catégories » sans CSS : la liste restait toujours affichée, en double | Filtres accessibles (`aria-pressed`) |
 | F6 | Description du HSRP copiée de celle du VPN ; « Fail2Ban » sans description | Textes corrigés |
 | F7 | Pas de menu mobile : la navigation débordait sur téléphone | Menu mobile accessible ; aucun débordement à 390 px |
-| F8 | Photo de profil de 464 Ko | Recompressée à 44 Ko |
+| F8 | Photo de profil de 464 Ko | Remplacée par une photo de 12 Ko |
 | F9 | Pas de `meta description`, de favicon, de lien d'évitement ni de focus visible | Ajoutés |
+
+## Renforcements, version 2 (11 décembre 2026)
+
+**Sécurité**
+- CSP durcie : `default-src 'none'` (tout est interdit sauf ce qui est explicitement autorisé), `base-uri 'none'`, `connect-src` limité à Web3Forms.
+- **Trusted Types** activés (`require-trusted-types-for 'script'`) : le code n'utilise aucune injection de HTML (`innerHTML`, `eval`…). Le navigateur refusera donc toute injection future, même si une faille était introduite dans le code.
+- **Anti-clickjacking** : sur github.io, le site refuse d'être affiché dans un cadre (`iframe`) d'un autre site. Il le fait en JavaScript, puisque l'en-tête `frame-ancestors` est impossible à définir sur GitHub Pages.
+- **Formulaire** : un envoi moins de 3 secondes après l'ouverture de la page est refusé (comportement typique d'un robot). Un message contenant plus de 2 liens est refusé (spam). Les caractères de contrôle sont supprimés et chaque champ est limité à 3 000 caractères.
+- Ajout de `/.well-known/security.txt` (RFC 9116), pour signaler une vulnérabilité.
+- Page `404.html` personnalisée, avec sa propre CSP.
+- Les PDF publiés sont désormais les versions renommées et **sans métadonnées** (le champ auteur ne contient plus les noms des camarades).
+
+**Performance** (mesurée avec un processeur ralenti 4 fois, pendant un défilement complet de la page)
+
+| Mesure | Avant | Après |
+|---|---|---|
+| Images/s en défilement sur PC | 14 | 58 |
+| Images/s au repos sur PC | 12,5 | 60 |
+| Images saccadées sur PC | 96 % | 0 % |
+| Images/s en défilement sur mobile | 56 | 60 |
+
+Causes corrigées :
+- les formes floues du fond (`filter: blur(70px)` animé) étaient recalculées à chaque image. Elles sont remplacées par des dégradés radiaux, déplacés par la carte graphique ;
+- le sol en perspective animait `background-position`, ce qui forçait un nouveau dessin à chaque image. Il anime désormais `transform` ;
+- le flou d'arrière-plan (`backdrop-filter`) était appliqué à une trentaine d'éléments. Il ne reste que sur la barre de navigation, la carte de profil et le formulaire, et uniquement sur grand écran ;
+- les effets d'inclinaison sont limités à un calcul par image, et la position des éléments est mise en cache ;
+- les animations hors écran sont mises en pause, et les sections hors écran ne sont pas dessinées (`content-visibility: auto`).
 
 ## Ce qui ne peut pas être fait en HTML (à configurer chez l'hébergeur)
 
@@ -83,7 +110,7 @@ X-Content-Type-Options: nosniff
 Permissions-Policy: camera=(), microphone=(), geolocation=()
 ```
 
-Dans les paramètres GitHub Pages, cochez aussi **Enforce HTTPS**. Vous pouvez enfin ajouter un fichier `/.well-known/security.txt` avec une adresse de contact dédiée.
+Dans les paramètres GitHub Pages, cochez aussi **Enforce HTTPS**. 
 
 ## Comportement conservé volontairement
 
