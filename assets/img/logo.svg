@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="lg-s" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7aa2ff"/><stop offset="1" stop-color="#33d6c2"/></linearGradient>
-    <linearGradient id="lg-b" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1c1846"/><stop offset="1" stop-color="#0a0919"/></linearGradient>
-  </defs>
-  <path d="M24 3 41.5 9.6v13.2c0 11.2-7.6 19-17.5 22.2C14.1 41.8 6.5 34 6.5 22.8V9.6z" fill="url(#lg-b)" stroke="url(#lg-s)" stroke-width="1.8"/>
-  <g fill="none" stroke="url(#lg-s)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M13 31.5V13.5h5.4a4.3 4.3 0 0 1 0 8.6H13"/>
-    <path d="M17.6 22.1 21.4 31.5"/>
-    <path d="M27.2 31.5V13.5h7.4"/>
-    <path d="M27.2 22.1h5.2"/>
-  </g>
-  <g fill="#33d6c2"><circle cx="34.8" cy="13.5" r="2.3"/><circle cx="32.6" cy="22.1" r="2.3"/><circle cx="21.4" cy="31.5" r="2.3"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo Raphael Ferreira"><title>Logo Raphael Ferreira</title><defs><mask id="rf-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120"><rect width="120" height="120" fill="#fff"/><path d="M12 112 112 12" stroke="#000" stroke-width="5.0"/></mask></defs><rect x="8" y="8" width="104" height="104" rx="24" fill="none" stroke="#ede9df" stroke-width="1.6"/><g fill="#ede9df" mask="url(#rf-cut)"><path transform="translate(26.420 83.000) scale(0.065714)" d="M0 0V-700H304Q370 -700 419.0 -677.0Q468 -654 495.0 -612.0Q522 -570 522 -513V-501Q522 -438 492.0 -399.0Q462 -360 418 -342V-324Q458 -322 480.0 -296.5Q502 -271 502 -229V0H370V-210Q370 -234 357.5 -249.0Q345 -264 316 -264H132V0ZM132 -384H290Q337 -384 363.5 -409.5Q390 -435 390 -477V-487Q390 -529 364.0 -554.5Q338 -580 290 -580H132Z M582 0V-700H1022V-580H714V-411H998V-291H714V0Z"/></g><path d="M31 93 93 31" stroke="#33d6c2" stroke-width="1.1" stroke-linecap="round"/></svg>

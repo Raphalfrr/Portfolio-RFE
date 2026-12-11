@@ -423,7 +423,7 @@ body.menu-open{overflow:hidden}
 .card .facts li{font-size:15px}
 
 /* ===== Logo ===== */
-.brand .logo{width:38px;height:38px;flex:none;filter:drop-shadow(0 4px 14px rgba(91,140,255,.35));transition:transform .3s}
+.brand .logo{width:38px;height:38px;flex:none;transition:transform .3s}
 .brand:hover .logo{transform:rotate(-6deg) scale(1.06)}
 .coin .back .logo{width:96px;height:96px;margin:0 auto}
 @media (max-width:600px){.coin .back .logo{width:72px;height:72px}}
