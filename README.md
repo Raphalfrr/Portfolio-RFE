@@ -17,4 +17,4 @@ docs/                  TP, procédures, rapports de stage, CV
 AUDIT-SECURITE.md      audit de sécurité et corrections apportées
 ```
 
-Site en ligne : https://raphalfrr.github.io/Portfolio-RFE/ (GitHub Pages, branche `main`).
+Site en ligne : https://rfe.digital/ (GitHub Pages, branche `main`, domaine OVH).

@@ -1,4 +1,4 @@
-Contact: https://raphalfrr.github.io/Portfolio-RFE/#contact
+Contact: https://rfe.digital/#contact
 Expires: 2027-12-31T23:00:00.000Z
 Preferred-Languages: fr, en
-Canonical: https://raphalfrr.github.io/Portfolio-RFE/.well-known/security.txt
+Canonical: https://rfe.digital/.well-known/security.txt

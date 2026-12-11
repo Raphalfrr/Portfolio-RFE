@@ -6,7 +6,7 @@
   document.documentElement.classList.remove('no-js');
 
   // Anti-clickjacking : le site refuse d'être affiché dans un cadre d'un autre site
-  if (window.top !== window.self && /(^|\.)github\.io$/.test(location.hostname)) {
+  if (window.top !== window.self && /(^|\.)(github\.io|rfe\.digital)$/.test(location.hostname)) {
     try { window.top.location.replace(location.href); } catch { document.documentElement.hidden = true; }
   }
 
