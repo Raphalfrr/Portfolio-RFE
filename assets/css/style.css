@@ -295,7 +295,7 @@ form.glass{border-radius:24px}
 .coin{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:coin 9s cubic-bezier(.6,0,.4,1) infinite}
 .coin-stage:hover .coin{animation-play-state:paused}
 .coin .face{position:absolute;inset:0;border-radius:50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border:3px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--accent),var(--accent2)) border-box;box-shadow:0 30px 60px -20px rgba(91,140,255,.55),inset 0 0 30px rgba(255,255,255,.08)}
-.coin .front img{width:100%;height:100%;object-fit:cover}
+.coin .front img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;border-radius:50%;clip-path:circle(50%)}
 .coin .back{transform:rotateY(180deg);display:grid;place-content:center;text-align:center;gap:6px;background:linear-gradient(140deg,rgba(91,140,255,.45),rgba(51,214,194,.25)) padding-box,linear-gradient(135deg,var(--accent),var(--accent2)) border-box}
 .coin .back b{font:700 54px/1 var(--head);color:#fff}
 .coin .back span{font:11px var(--mono);color:rgba(255,255,255,.85);padding:0 22px}
@@ -409,3 +409,16 @@ body.menu-open{overflow:hidden}
 }
 /* Très grands écrans */
 @media (min-width:1600px){:root{--max:1360px}body{font-size:17px}}
+
+/* Médaillon photo : découpe ronde garantie même pendant la rotation 3D */
+.coin .face{clip-path:circle(50%)}
+.coin .front{padding:0;border:0;background:linear-gradient(135deg,var(--accent),var(--accent2));padding:3px}
+
+
+/* Veille : étapes numérotées */
+.vsteps{list-style:none;counter-reset:v;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.vsteps li{counter-increment:v;display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:start}
+.vsteps li::before{content:counter(v);grid-row:span 2;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font:600 15px var(--head);color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.vsteps b{font:600 16px var(--head)}
+.vsteps span{color:var(--muted);font-size:14.5px}
+.card .facts li{font-size:15px}

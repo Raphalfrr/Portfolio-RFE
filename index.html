@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raphael Ferreira — Réseaux, systèmes & cybersécurité</title>
-<meta name="claude:search" content="Portfolio personnel sombre d'un administrateur réseaux et systèmes orienté cloud et cybersécurité. On y parcourt son profil, ses domaines d'expertise, ses projets techniques filtrables avec leurs documents, son parcours, ses outils, ses certifications visées et un formulaire de contact. Style site vitrine moderne, type portfolio BTS SIO.">
+<meta name="claude:search" content="Portfolio personnel sombre d'un administrateur réseaux et systèmes orienté cloud et cybersécurité. On y parcourt son profil, ses domaines d'expertise, ses projets techniques filtrables avec leurs documents, son parcours, ses outils, ses certifications, sa veille en cybersécurité et un formulaire de contact. Style site vitrine moderne, type portfolio professionnel.">
 <meta name="description" content="Portfolio de Raphael Ferreira : administrateur réseaux & systèmes, BTS SIO SISR, master Cybersécurité & Cloud Computing. Projets, parcours, outils et contact.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'; manifest-src 'self'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -49,7 +49,7 @@
       <li><a href="#projets"><span>02</span>Projets</a></li>
       <li><a href="#parcours"><span>03</span>Parcours</a></li>
       <li><a href="#outils"><span>04</span>Outils</a></li>
-      <li><a href="#bts"><span>05</span>BTS SIO</a></li>
+      <li><a href="#veille"><span>05</span>Veille</a></li>
       <li><a href="#contact"><span>06</span>Contact</a></li>
     </ul>
     <a href="#contact" class="btn primary cta">Me contacter</a>
@@ -299,29 +299,48 @@
     </div>
   </section>
 
-  <section class="block alt" id="bts">
+  <section class="block alt" id="veille">
     <div class="wrap">
       <div class="sh reveal">
-        <div><p class="kicker">BTS SIO</p><h2>Veille et patrimoine informatique.</h2></div>
-        <p>Les éléments attendus pour l'épreuve du BTS SIO.</p>
+        <div><p class="kicker">Veille</p><h2>Veille technologique et cybersécurité.</h2></div>
+        <p>Une veille quotidienne pour anticiper les menaces, appliquer les correctifs à temps et faire évoluer les infrastructures.</p>
       </div>
       <div class="grid3">
         <article class="card glass tilt reveal">
-          <span class="num">/Veille</span>
-          <h3>Veille informatique</h3>
-          <p>Je surveille en continu les évolutions technologiques et les menaces de sécurité. Je définis des objectifs précis, je choisis des sources fiables (CERT-FR, sites spécialisés, rapports d'analystes) et je centralise l'information avec des alertes et des flux RSS. Cette veille débouche sur des actions concrètes, comme l'application d'un correctif ou le renforcement d'une configuration.</p>
+          <span class="num">/Thèmes</span>
+          <div class="badge"><svg class="ico"><use href="#i-shield"/></svg></div>
+          <h3>Thèmes suivis</h3>
+          <ul class="facts">
+            <li><b>Vulnérabilités critiques</b> et correctifs : Windows, Cisco, Fortinet, VMware</li>
+            <li><b>Rançongiciels</b> et techniques d'attaque</li>
+            <li><b>Sécurité du Cloud</b> : Azure, Microsoft 365, identité et accès</li>
+            <li><b>Zero Trust</b> et segmentation réseau</li>
+            <li><b>Réglementation</b> : NIS2, RGPD, ISO 27001</li>
+            <li><b>IA</b> appliquée à la cybersécurité</li>
+          </ul>
         </article>
         <article class="card glass tilt reveal">
-          <span class="num">/Patrimoine</span>
-          <h3>Patrimoine informatique</h3>
-          <p>Le patrimoine informatique regroupe les matériels, logiciels, données et services d'une organisation. Le connaître, l'inventorier (avec GLPI par exemple) et le documenter est la condition pour le maintenir, le faire évoluer et le protéger.</p>
+          <span class="num">/Sources</span>
+          <div class="badge"><svg class="ico"><use href="#i-globe"/></svg></div>
+          <h3>Mes sources</h3>
+          <ul class="facts">
+            <li><b>Institutionnelles</b> : CERT-FR et ANSSI, Cybermalveillance.gouv.fr, catalogue KEV de la CISA</li>
+            <li><b>Éditeurs</b> : Microsoft Security Response Center, avis de sécurité Cisco et Fortinet</li>
+            <li><b>Presse spécialisée</b> : LeMagIT, ZATAZ, BleepingComputer</li>
+            <li><b>Communauté</b> : LinkedIn, retours d'expérience et conférences</li>
+          </ul>
         </article>
-        <a class="card project glass tilt reveal" href="docs/fiche-competences.pdf" target="_blank" rel="noopener noreferrer">
-          <div class="top"><span>/Synthèse</span><svg class="ico"><use href="#i-arrow"/></svg></div>
-          <h3>Tableau de synthèse des compétences</h3>
-          <p>La fiche qui recense les compétences du référentiel BTS SIO couvertes par mes réalisations entre 2023 et 2025.</p>
-          <ul class="tags"><li>PDF</li><li>2023 – 2025</li></ul>
-        </a>
+        <article class="card glass tilt reveal">
+          <span class="num">/Méthode</span>
+          <div class="badge"><svg class="ico"><use href="#i-chart"/></svg></div>
+          <h3>Comment je l'exploite</h3>
+          <ol class="vsteps">
+            <li><b>Collecter</b><span>Flux RSS et alertes centralisés dans un agrégateur.</span></li>
+            <li><b>Trier</b><span>Je garde ce qui touche les systèmes que j'administre.</span></li>
+            <li><b>Analyser</b><span>Impact, exposition et urgence de chaque alerte.</span></li>
+            <li><b>Agir</b><span>Correctif, durcissement ou note à l'équipe.</span></li>
+          </ol>
+        </article>
       </div>
     </div>
   </section>
@@ -394,10 +413,11 @@
 
 <footer>
   <div class="wrap">
-    <p>© <span id="year">2026</span> Raphael Ferreira · Portfolio BTS SIO SISR</p>
+    <p>© <span id="year">2026</span> Raphael Ferreira · Administrateur systèmes &amp; réseaux</p>
     <nav aria-label="Liens du pied de page">
       <a href="#projets">Projets</a>
       <a href="#parcours">Parcours</a>
+      <a href="#veille">Veille</a>
       <a href="https://www.linkedin.com/in/raphael-f-729936234/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://github.com/Raphalfrr" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://www.ferhac.fr/" target="_blank" rel="noopener noreferrer">FERHAC</a>
